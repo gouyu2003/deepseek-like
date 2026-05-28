@@ -1,0 +1,3 @@
+# Exclude agent-specific scripts and skills from GitHub language statistics
+.agents/** linguist-vendored
+skills-lock.json linguist-vendored
